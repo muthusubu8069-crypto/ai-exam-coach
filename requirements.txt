@@ -1,5 +1,3 @@
-text
-
 streamlit
 groq
 duckduckgo-search
