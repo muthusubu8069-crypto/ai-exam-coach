@@ -1,0 +1,8 @@
+text
+
+streamlit
+groq
+duckduckgo-search
+gTTS
+pypdf
+fpdf2
